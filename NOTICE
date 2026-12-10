@@ -1,0 +1,39 @@
+QuantumScientificComputing
+Copyright 2026 Qatlib Contributors.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The Lean sources in this repository were exported as a clean snapshot from a
+private repository of the QuantumAtlas open-question research line. The export
+changed module paths and namespace prefixes and removed internal tracking
+references from comments. The proofs are unchanged.
+
+Source: commit 64d8ae580f4649bacbde36f965dcc9f18db15dcf of the QuantumAtlas
+open-question research repository (its main branch at the time of the export).
+No build of the source repository was run for this snapshot; the CI of the
+pull request that added the sources is the build check.
+
+Scope: 169 library modules in nineteen units (ConservativeThinFilmQuantumMLMC,
+ContactReactionConicCertificates, CyclicElastoplasticDissipationRearrangement,
+ElasticWaveCrossing, EllipticExceedance, GalerkinQuantumGoalCertificates,
+GoalAfemQuantumSourceDiscovery, HighContrastEllipticQuantumCoarseSpace,
+HighFrequencyAcoustoelasticEnergy, HotNeutronCollisionMomentClosure,
+LayeredBasinSeismicReceiverScaling, MixedFEMQuantumInfSup,
+MortarPenaltyRobustQuantumCondensation, NearshoreTsunamiWarningCorrection,
+OpenNeutrinoFlavorFluxLogWindow, PostShockEntropyFrontQuantumComplexity,
+SchrodingerPoissonCoarseObservableFeedback, VlasovFeedbackQuantumPropagation and
+WetDryQuantumInverseScale) and 41 strict consumers.
+
+Changes:
+- QatlibOpenQuestions.OpenQuestions became QuantumScientificComputing, and
+  QatlibOpenQuestionsTests became QuantumScientificComputingTests; module
+  paths follow the same rule. Research sub-namespaces without a shared prefix
+  keep their names.
+- 171 research-tracking lines were removed from 171 files.
+- No other comment was changed.
+Outside comments, every exported file equals the source file after the
+module-path and namespace rename, byte for byte. The build files, the two
+READMEs, this notice, the formalization note and
+verification/QuantumScientificComputingTests/AxiomAudit.lean were written for
+this repository and are not part of the source. The transitive Qatlib import
+closure of this repository has 281 modules.
