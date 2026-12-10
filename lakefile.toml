@@ -1,0 +1,38 @@
+name = "QuantumScientificComputing"
+keywords = [
+  "lean4",
+  "mathlib",
+  "qatlib",
+  "formal-verification",
+  "formal-mathematics",
+  "quantum-computing",
+  "scientific-computing",
+  "numerical-analysis",
+  "finite-elements",
+  "uncertainty-quantification",
+]
+defaultTargets = ["QuantumScientificComputing", "QuantumScientificComputingTests"]
+platformIndependent = true
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "Qatlib"
+git = "https://github.com/quantum-atlas-ai/qatlib.git"
+rev = "724710d0eb110c0f5c28c9e1efa3a9e8f2c251d7"
+
+# Library modules keep the source repository's build options: only the
+# package-level autoImplicit = false above. Style and deprecation linters are
+# warnings there, so the exported proofs stay byte-identical to the verified
+# sources instead of being edited to satisfy a stricter local gate.
+[[lean_lib]]
+name = "QuantumScientificComputing"
+globs = ["QuantumScientificComputing", "QuantumScientificComputing.+"]
+
+[[lean_lib]]
+name = "QuantumScientificComputingTests"
+srcDir = "verification"
+globs = ["QuantumScientificComputingTests", "QuantumScientificComputingTests.+"]
+leanOptions = { warningAsError = true }
