@@ -3,8 +3,24 @@ name: CI
 on:
   push:
     branches: [main]
+    # Changes that cannot affect the build do not start the workflow; workflow_dispatch stays available.
+    paths-ignore:
+      - "*.md"
+      - "**/*.md"
+      - "LICENSE"
+      - "NOTICE"
+      - ".gitignore"
+      - ".gitattributes"
   pull_request:
     branches: [main]
+    # Changes that cannot affect the build do not start the workflow; workflow_dispatch stays available.
+    paths-ignore:
+      - "*.md"
+      - "**/*.md"
+      - "LICENSE"
+      - "NOTICE"
+      - ".gitignore"
+      - ".gitattributes"
   workflow_dispatch:
 
 permissions:
